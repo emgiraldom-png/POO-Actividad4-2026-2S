@@ -1,0 +1,4 @@
+Universidad Nacional de Colombia - Sede Medellín
+Programación Orientada a Objetos 2026-2S
+Este es el archivo prueba.txt del ejercicio 6.8.
+Se lee línea por línea y se muestra en la ventana.
